@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+        <script type="text/javascript" crossorigin="" async="" src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/array.js.descargar"></script>
+        <script src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/e.js.descargar"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SCAPE Restobar Karaoke</title>
+<script src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="icon" href="imagen/scape1.ico">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/css2" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css" />
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#FF4500',
+secondary: '#FFD700'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+.fire-text {
+background: linear-gradient(45deg, #FF4500, #FFD700, #FF6347);
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+background-clip: text;
+animation: fireGlow 2s ease-in-out infinite alternate;
+}
+@keyframes fireGlow {
+0% { filter: brightness(1) saturate(1); }
+100% { filter: brightness(1.2) saturate(1.3); }
+}
+.hero-bg {
+background: linear-gradient(135deg, rgba(0,0,0,0.7), rgba(255,69,0,0.3)),
+url('https://readdy.ai/api/search-image?query=modern%20upscale%20bar%20interior%20with%20warm%20lighting%2C%20karaoke%20setup%2C%20cocktail%20bar%2C%20dark%20atmosphere%20with%20orange%20and%20red%20accent%20lighting%2C%20professional%20photography%2C%20high-end%20restaurant%20ambiance&width=1920&height=1080&seq=hero1&orientation=landscape');
+background-size: cover;
+background-position: center;
+background-attachment: fixed;
+}
+.card-hover {
+transition: all 0.3s ease;
+}
+.card-hover:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(255, 69, 0, 0.3);
+}
+</style>
+<body class="bg-black text-white">
+<nav class="fixed top-0 w-full z-50 backdrop-blur-sm border-b border-primary/20 bg-black/90">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<h1 class="text-2xl font-[&#39;Pacifico&#39;] fire-text">SCAPE</h1>
+</div>
+<div class="hidden md:flex space-x-8">
+<a href="#inicio" class="text-white hover:text-primary transition-colors cursor-pointer">Inicio</a>
+<a href="#cocteles" class="text-white hover:text-primary transition-colors cursor-pointer">Cocteles</a>
+<a href="#cervezas" class="text-white hover:text-primary transition-colors cursor-pointer">Cervezas</a>
+<a href="#karaoke" class="text-white hover:text-primary transition-colors cursor-pointer">Karaoke</a>
+<a href="#eventos" class="text-white hover:text-primary transition-colors cursor-pointer">Eventos</a>
+</div>
+<div class="md:hidden">
+<button class="text-white hover:text-primary cursor-pointer">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line ri-lg"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section id="inicio" class="hero-bg min-h-screen flex items-center">
+<div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-left max-w-3xl">
+<h1 class="text-5xl md:text-7xl font-bold mb-6">
+<span class="fire-text font-[&#39;Pacifico&#39;]">SCAPE</span><br>
+<span class="text-white">Restobar Karaoke</span>
+</h1>
+<p class="text-xl md:text-2xl text-gray-300 mb-8 leading-relaxed">
+Vive la experiencia única donde los mejores cocteles, cerveza Pilsener y Club se encuentran con el karaoke más divertido de la ciudad
+</p>
+</div>
+</div>
+</section>
+<section id="cocteles" class="py-20 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold mb-4">
+<span class="fire-text">Cocteles</span> Exclusivos
+</h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Descubre nuestra selección de cocteles artesanales preparados por los mejores bartenders
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+<div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+<img src="imagen/mojito_clasico.jpg" alt="Mojito Clásico" class="w-full h-48 object-cover object-top">
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-white">Mojito Clásico</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-sm">Popular</span>
+</div>
+<p class="text-gray-400 mb-3">Ron blanco, menta fresca, lima, azúcar, agua con gas</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-secondary">$12.00</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+<img src="imagen/whiskey.jpg" alt="Whiskey Sour" class="w-full h-48 object-cover object-top">
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-white">Whiskey Sour</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-sm">Nuevo</span>
+</div>
+<p class="text-gray-400 mb-3">Whiskey bourbon, jugo de limón, jarabe simple, clara de huevo</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-secondary">$15.00</span>
+</div>
+</div>
+</div>
+<div class="bg-gray-800 rounded-lg overflow-hidden card-hover">
+<img src="imagen/scape_fire.jpg" alt="Scape Fire" class="w-full h-48 object-cover object-top">
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-white">Scape Fire</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-sm">Especialidad</span>
+</div>
+<p class="text-gray-400 mb-3">Tequila premium, licor de naranja, chile habanero, lima</p>
+<div class="flex justify-between items-center">
+<span class="text-2xl font-bold text-secondary">$18.00</span>
+
+</div>
+</div>
+</div>
+</div>
+<div class="text-center">
+<a href="Carta Completa.html" data-readdy="true">
+<button class="border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 !rounded-button text-lg transition-all whitespace-nowrap cursor-pointer">
+Ver Carta Completa
+</button>
+</a>
+</div>
+</div>
+</section>
+<section id="cervezas" class="py-20 bg-black">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold mb-4">
+Cervezas <span class="fire-text">Premium</span>
+</h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Disfruta de las mejores marcas de cerveza en el ambiente perfecto
+</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+<div class="bg-gray-900 rounded-lg p-8 card-hover">
+<div class="flex items-center mb-6">
+<div class="w-16 h-16 flex items-center justify-center bg-primary rounded-lg mr-4">
+<i class="ri-beer-fill ri-2x text-white"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-white">Pilsener</h3>
+<p class="text-gray-400">La cerveza del Ecuador</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Pilsener Botella 330ml</span>
+<span class="text-secondary font-bold">$3.50</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Pilsener Lata 355ml</span>
+<span class="text-secondary font-bold">$4.00</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Pilsener Light 330ml</span>
+<span class="text-secondary font-bold">$3.75</span>
+</div>
+</div>
+<div class="mt-6 p-4 bg-primary/20 rounded-lg">
+<p class="text-primary font-semibold">Happy Hour: 2x1 en Pilsener de 5pm a 7pm</p>
+</div>
+</div>
+<div class="bg-gray-900 rounded-lg p-8 card-hover">
+<div class="flex items-center mb-6">
+<div class="w-16 h-16 flex items-center justify-center bg-secondary rounded-lg mr-4">
+<i class="ri-beer-fill ri-2x text-black"></i>
+</div>
+<div>
+<h3 class="text-2xl font-bold text-white">Club Premium</h3>
+<p class="text-gray-400">Cerveza premium ecuatoriana</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Club Premium 330ml</span>
+<span class="text-secondary font-bold">$4.50</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Club Verde 330ml</span>
+<span class="text-secondary font-bold">$4.25</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-700">
+<span class="text-white">Club Dorada 330ml</span>
+<span class="text-secondary font-bold">$4.75</span>
+</div>
+</div>
+<div class="mt-6 p-4 bg-secondary/20 rounded-lg">
+<p class="text-secondary font-semibold">Combo: 6 Club + Piqueo por $25.00</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="karaoke" class="py-20 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold mb-4">
+<span class="fire-text">Karaoke</span> Premium
+</h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Más de 10,000 canciones en español, inglés y otros idiomas. Salas privadas y área general disponibles
+</p>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mb-16">
+<div>
+<img src="imagen/salakaraoke.jpg" alt="Sala Karaoke" class="w-full h-80 object-cover object-top rounded-lg mb-6">
+<h3 class="text-2xl font-bold text-white mb-4">Salas Privadas VIP</h3>
+<ul class="space-y-3 text-gray-300">
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Capacidad para 2-15 personas
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Sistema de sonido profesional
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Iluminación LED personalizable
+</li>
+<li class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-check-line text-primary"></i>
+</div>
+Servicio de bebidas y piqueos
+</li>
+</ul>
+</div>
+<div class="bg-gray-800 rounded-lg p-8">
+<h3 class="text-2xl font-bold text-white mb-6">Catálogo de Canciones</h3>
+<div class="space-y-4 mb-8">
+<div class="flex justify-between items-center p-3 bg-gray-700 rounded">
+<span class="text-white">Baladas Románticas</span>
+<span class="text-secondary">2,500+ canciones</span>
+</div>
+<div class="flex justify-between items-center p-3 bg-gray-700 rounded">
+<span class="text-white">Rock &amp; Pop Internacional</span>
+<span class="text-secondary">3,200+ canciones</span>
+</div>
+<div class="flex justify-between items-center p-3 bg-gray-700 rounded">
+<span class="text-white">Música Latina</span>
+<span class="text-secondary">2,800+ canciones</span>
+</div>
+<div class="flex justify-between items-center p-3 bg-gray-700 rounded">
+<span class="text-white">Reggaeton &amp; Urbano</span>
+<span class="text-secondary">1,500+ canciones</span>
+</div>
+</div>
+<div class="bg-primary/20 p-4 rounded-lg">
+<h4 class="text-primary font-bold mb-2">Precios Sala VIP</h4>
+<p class="text-white">$25/hora (2-6 personas)</p>
+<p class="text-white">$35/hora (7-15 personas)</p>
+<p class="text-gray-300 text-sm mt-2">Incluye: Sistema de karaoke, 2 micrófonos, iluminación</p>
+</div>
+</div>
+</div>
+</section>
+<section id="eventos" class="py-20 bg-black">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl md:text-5xl font-bold mb-4">
+<span class="fire-text">Eventos</span> Especiales
+</h2>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Celebra tus momentos especiales con nosotros. Paquetes personalizados para cada ocasión
+</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-16">
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+<i class="ri-cake-3-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Cumpleaños</h3>
+<p class="text-gray-400">Celebra tu día especial con karaoke, cocteles y diversión</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center bg-secondary rounded-full mx-auto mb-4">
+<i class="ri-building-line ri-2x text-black"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Corporativos</h3>
+<p class="text-gray-400">Reuniones de empresa, team building y celebraciones</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center bg-primary rounded-full mx-auto mb-4">
+<i class="ri-heart-line ri-2x text-white"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Despedidas</h3>
+<p class="text-gray-400">Despedidas de soltero/a con el mejor ambiente</p>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 flex items-center justify-center bg-secondary rounded-full mx-auto mb-4">
+<i class="ri-group-line ri-2x text-black"></i>
+</div>
+<h3 class="text-xl font-bold text-white mb-2">Fiestas Privadas</h3>
+<p class="text-gray-400">Eventos exclusivos con servicio personalizado</p>
+</div>
+</div>
+<div class="bg-gray-900 rounded-lg p-8 mb-12">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<div>
+<h3 class="text-2xl font-bold text-white mb-6">Paquetes de Eventos</h3>
+<div class="space-y-6">
+<div class="border-l-4 border-primary pl-4">
+<h4 class="text-lg font-bold text-white mb-2">Paquete Básico</h4>
+<p class="text-gray-400 mb-2">Perfecto para grupos de 10-20 personas</p>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Sala privada por 3 horas</li>
+<li>• 2 botellas de bebida incluidas</li>
+<li>• Piqueos variados</li>
+<li>• Sistema de karaoke completo</li>
+</ul>
+<p class="text-secondary font-bold mt-2">Desde $180</p>
+</div>
+<div class="border-l-4 border-secondary pl-4">
+<h4 class="text-lg font-bold text-white mb-2">Paquete Premium</h4>
+<p class="text-gray-400 mb-2">Ideal para celebraciones especiales</p>
+<ul class="text-sm text-gray-300 space-y-1">
+<li>• Sala VIP por 4 horas</li>
+<li>• Barra libre de cocteles</li>
+<li>• Cena completa incluida</li>
+<li>• Decoración temática</li>
+<li>• DJ personalizado</li>
+</ul>
+<p class="text-secondary font-bold mt-2">Desde $350</p>
+</div>
+</div>
+</div>
+<div>
+<img src="imagen/eventos-karaoke.jpg" alt="Evento Privado" class="w-full h-80 object-cover object-top rounded-lg">
+</div>
+</div>
+</div>
+<div class="text-center">
+</div>
+</div>
+</section>
+<footer class="bg-black py-16 border-t border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div>
+<h3 class="text-2xl font-[&#39;Pacifico&#39;] fire-text mb-4">SCAPE</h3>
+<p class="text-gray-400 mb-4">
+El mejor restobar karaoke de la ciudad. Cocteles premium, cervezas Pilsener y Club, y la mejor experiencia de karaoke.
+</p>
+<div class="flex space-x-4">
+<a href="https://www.facebook.com/SCAPEbarkaraoke" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors cursor-pointer">
+<i class="ri-facebook-fill text-white"></i>
+</a>
+<a href="https://www.instagram.com/scape_restobarkaraoke/" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors cursor-pointer">
+<i class="ri-instagram-line text-white"></i>
+</a>
+<a href="https://www.tiktok.com/@scape_restobar?lang=es-419" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors cursor-pointer">
+<i class="ri-tiktok-line text-white"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Horarios</h4>
+<div class="space-y-2 text-gray-400">
+<p>Lunes - Miércoles: 6:00 PM - 22:00 PM</p>
+<p>Jueves - Sábado: 6:00 PM - 23:00 PM</p>
+<p>Domingo: 6:00 PM - 21:00 PM</p>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Ubicación</h4>
+<div class="space-y-3">
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+<span class="text-gray-400">Av. Calle esmeraldas/ frente agropecuaria Andrade</span>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+<span class="text-gray-400">Av.  Juan montalvo/ frente a la iglesia catolica central</span>
+</div>
+</div>
+</div>
+
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 text-center">
+<p class="text-gray-400">
+© 2025 SCAPE Restobar Karaoke. Todos los derechos reservados.
+</p>
+</div>
+</div>
+</footer>
+<script type="text/javascript" crossorigin="anonymous" src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/surveys.js.descargar"></script><script type="text/javascript" crossorigin="anonymous" src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/config.js.descargar"></script><script type="text/javascript" crossorigin="anonymous" src="./SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke_files/dead-clicks-autocapture.js.descargar"></script><script id="navigation-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const nav = document.querySelector('nav');
+const navLinks = document.querySelectorAll('nav a[href^="#"]');
+window.addEventListener('scroll', function() {
+if (window.scrollY > 100) {
+nav.classList.add('bg-black');
+nav.classList.remove('bg-black/90');
+} else {
+nav.classList.add('bg-black/90');
+nav.classList.remove('bg-black');
+}
+});
+navLinks.forEach(link => {
+link.addEventListener('click', function(e) {
+e.preventDefault();
+const targetId = this.getAttribute('href');
+const targetElement = document.querySelector(targetId);
+if (targetElement) {
+const offsetTop = targetElement.offsetTop - 80;
+window.scrollTo({
+top: offsetTop,
+behavior: 'smooth'
+});
+}
+});
+});
+});
+</script>
+<script id="form-validation">
+document.addEventListener('DOMContentLoaded', function() {
+const reservationForm = document.querySelector('#reservas form');
+reservationForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const formData = new FormData(this);
+const nombre = this.querySelector('input[type="text"]').value;
+const telefono = this.querySelector('input[type="tel"]').value;
+const fecha = this.querySelector('input[type="date"]').value;
+const hora = this.querySelector('input[type="time"]').value;
+if (!nombre || !telefono || !fecha || !hora) {
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-red-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = 'Por favor completa todos los campos obligatorios';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 3000);
+return;
+}
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-green-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = '¡Reserva enviada exitosamente! Te contactaremos pronto para confirmar.';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 4000);
+this.reset();
+});
+});
+</script>
+<script id="mobile-menu">
+document.addEventListener('DOMContentLoaded', function() {
+const mobileMenuButton = document.querySelector('.md\\:hidden button');
+const mobileMenu = document.querySelector('.md\\:flex');
+if (mobileMenuButton) {
+mobileMenuButton.addEventListener('click', function() {
+console.log('Mobile menu clicked');
+});
+}
+});
+</script>
+<script id="cotizacion-modal-handler">
+document.addEventListener('DOMContentLoaded', function() {
+const cotizacionModal = document.getElementById('cotizacion-modal');
+const cotizarEventoBtn = document.getElementById('cotizar-evento-btn');
+const closeCotizacionModal = document.getElementById('close-cotizacion-modal');
+const cancelCotizacion = document.getElementById('cancel-cotizacion');
+const cotizacionForm = document.getElementById('cotizacion-form');
+const numInvitadosSelect = document.getElementById('num-invitados-select');
+const duracionEventoSelect = document.getElementById('duracion-evento-select');
+const paquetes = {
+'cumpleanos': {
+'10-20': { nombre: 'Cumpleaños Íntimo', precio: 180, descripcion: 'Perfecto para celebraciones familiares' },
+'21-40': { nombre: 'Cumpleaños Clásico', precio: 280, descripcion: 'Ideal para fiestas de amigos' },
+'41-60': { nombre: 'Cumpleaños Especial', precio: 380, descripcion: 'Celebración memorable' },
+'61-100': { nombre: 'Cumpleaños Premium', precio: 550, descripcion: 'Fiesta espectacular' },
+'100+': { nombre: 'Cumpleaños Mega', precio: 750, descripcion: 'Evento inolvidable' }
+},
+'corporativo': {
+'10-20': { nombre: 'Team Building Básico', precio: 220, descripcion: 'Perfecto para equipos pequeños' },
+'21-40': { nombre: 'Evento Corporativo', precio: 350, descripcion: 'Ideal para departamentos' },
+'41-60': { nombre: 'Conferencia Premium', precio: 480, descripcion: 'Eventos empresariales' },
+'61-100': { nombre: 'Congreso Corporativo', precio: 680, descripcion: 'Grandes reuniones' },
+'100+': { nombre: 'Convención Empresarial', precio: 950, descripcion: 'Eventos masivos' }
+},
+'despedida': {
+'10-20': { nombre: 'Despedida Íntima', precio: 200, descripcion: 'Celebración entre amigos cercanos' },
+'21-40': { nombre: 'Despedida Clásica', precio: 320, descripcion: 'Fiesta tradicional' },
+'41-60': { nombre: 'Despedida Premium', precio: 420, descripcion: 'Noche especial' },
+'61-100': { nombre: 'Despedida Épica', precio: 600, descripcion: 'Celebración memorable' },
+'100+': { nombre: 'Despedida Mega', precio: 850, descripcion: 'Fiesta inolvidable' }
+},
+'fiesta_privada': {
+'10-20': { nombre: 'Fiesta Privada Básica', precio: 190, descripcion: 'Celebración íntima' },
+'21-40': { nombre: 'Fiesta Privada Clásica', precio: 300, descripcion: 'Evento social perfecto' },
+'41-60': { nombre: 'Fiesta Privada Premium', precio: 420, descripcion: 'Noche de lujo' },
+'61-100': { nombre: 'Fiesta Privada VIP', precio: 580, descripcion: 'Experiencia exclusiva' },
+'100+': { nombre: 'Fiesta Privada Élite', precio: 800, descripcion: 'Evento de alto nivel' }
+}
+};
+function updatePaquetes() {
+const tipoEvento = document.querySelector('input[name="tipo_evento"]:checked')?.value;
+const numInvitados = numInvitadosSelect.value;
+const paquetesLista = document.getElementById('paquetes-lista');
+if (tipoEvento && numInvitados && paquetes[tipoEvento] && paquetes[tipoEvento][numInvitados]) {
+const paqueteRecomendado = paquetes[tipoEvento][numInvitados];
+paquetesLista.innerHTML = `
+<div class="border border-primary rounded-lg p-4 bg-primary/10">
+<div class="flex justify-between items-start mb-2">
+<h5 class="text-white font-bold">${paqueteRecomendado.nombre}</h5>
+<span class="text-secondary font-bold text-lg">$${paqueteRecomendado.precio}</span>
+</div>
+<p class="text-gray-300 text-sm mb-3">${paqueteRecomendado.descripcion}</p>
+<div class="space-y-1 text-xs text-gray-400">
+<p>• Sala privada incluida</p>
+<p>• Sistema de karaoke completo</p>
+<p>• Servicio de meseros</p>
+<p>• Decoración básica</p>
+</div>
+</div>
+`;
+} else {
+paquetesLista.innerHTML = '<div class="text-gray-400 text-center py-4">Selecciona el tipo de evento y número de invitados para ver paquetes disponibles</div>';
+}
+calculateEventPrice();
+}
+function calculateEventPrice() {
+const tipoEvento = document.querySelector('input[name="tipo_evento"]:checked')?.value;
+const numInvitados = numInvitadosSelect.value;
+const duracion = parseInt(duracionEventoSelect.value);
+let precioBase = 0;
+if (tipoEvento && numInvitados && paquetes[tipoEvento] && paquetes[tipoEvento][numInvitados]) {
+precioBase = paquetes[tipoEvento][numInvitados].precio;
+if (duracion > 4) {
+precioBase += (duracion - 4) * 50;
+}
+}
+let serviciosAdicionales = 0;
+let serviciosTexto = '';
+const checkboxes = document.querySelectorAll('input[name="servicios_evento[]"]:checked');
+checkboxes.forEach(checkbox => {
+switch(checkbox.value) {
+case 'dj':
+serviciosAdicionales += 80;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>DJ Personalizado:</span><span>$80</span></div>';
+break;
+case 'decoracion':
+serviciosAdicionales += 60;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Decoración Temática:</span><span>$60</span></div>';
+break;
+case 'barra_libre':
+serviciosAdicionales += 120;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Barra Libre:</span><span>$120</span></div>';
+break;
+case 'catering_basico':
+serviciosAdicionales += 100;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Catering Básico:</span><span>$100</span></div>';
+break;
+case 'catering_premium':
+serviciosAdicionales += 180;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Catering Premium:</span><span>$180</span></div>';
+break;
+case 'fotografia':
+serviciosAdicionales += 150;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Fotografía:</span><span>$150</span></div>';
+break;
+}
+});
+document.getElementById('precio-evento-base').textContent = precioBase;
+document.getElementById('servicios-evento-precio').innerHTML = serviciosTexto;
+document.getElementById('precio-evento-total').textContent = precioBase + serviciosAdicionales;
+}
+function openCotizacionModal() {
+cotizacionModal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+calculateEventPrice();
+}
+function closeCotizacionModal() {
+cotizacionModal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+cotizacionForm.reset();
+calculateEventPrice();
+const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+const radioButtons = document.querySelectorAll('input[type="radio"]');
+checkboxes.forEach(checkbox => {
+checkbox.checked = false;
+const icon = checkbox.parentElement.querySelector('.checkbox-icon');
+if (icon) icon.classList.add('hidden');
+});
+radioButtons.forEach(radio => {
+radio.checked = false;
+const dot = radio.parentElement.querySelector('.radio-dot');
+if (dot) dot.classList.add('hidden');
+});
+updatePaquetes();
+}
+cotizarEventoBtn.addEventListener('click', openCotizacionModal);
+closeCotizacionModal.addEventListener('click', closeCotizacionModal);
+cancelCotizacion.addEventListener('click', closeCotizacionModal);
+cotizacionModal.addEventListener('click', function(e) {
+if (e.target === cotizacionModal) {
+closeCotizacionModal();
+}
+});
+numInvitadosSelect.addEventListener('change', updatePaquetes);
+duracionEventoSelect.addEventListener('change', calculateEventPrice);
+const radioButtons = document.querySelectorAll('input[name="tipo_evento"]');
+radioButtons.forEach(radio => {
+radio.addEventListener('change', function() {
+radioButtons.forEach(r => {
+const dot = r.parentElement.querySelector('.radio-dot');
+if (dot) dot.classList.add('hidden');
+});
+if (this.checked) {
+const dot = this.parentElement.querySelector('.radio-dot');
+if (dot) dot.classList.remove('hidden');
+}
+updatePaquetes();
+});
+});
+const eventCheckboxes = document.querySelectorAll('input[name="servicios_evento[]"]');
+eventCheckboxes.forEach(checkbox => {
+checkbox.addEventListener('change', function() {
+const icon = this.parentElement.querySelector('.checkbox-icon');
+if (this.checked) {
+icon.classList.remove('hidden');
+} else {
+icon.classList.add('hidden');
+}
+calculateEventPrice();
+});
+});
+cotizacionForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const nombre = this.querySelector('input[name="nombre_evento"]').value;
+const telefono = this.querySelector('input[name="telefono_evento"]').value;
+const email = this.querySelector('input[name="email_evento"]').value;
+const tipoEvento = document.querySelector('input[name="tipo_evento"]:checked');
+const numInvitados = this.querySelector('select[name="num_invitados"]').value;
+if (!nombre || !telefono || !email || !tipoEvento || !numInvitados) {
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-red-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = 'Por favor completa todos los campos obligatorios';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 3000);
+return;
+}
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-green-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = '¡Solicitud de cotización enviada exitosamente! Te contactaremos pronto con una propuesta detallada.';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 4000);
+closeCotizacionModal();
+});
+});
+</script>
+<script id="vip-modal-handler">
+document.addEventListener('DOMContentLoaded', function() {
+const vipModal = document.getElementById('vip-modal');
+const reservarVipBtn = document.getElementById('reservar-vip-btn');
+const closeVipModal = document.getElementById('close-vip-modal');
+const cancelVipReservation = document.getElementById('cancel-vip-reservation');
+const vipForm = document.getElementById('vip-reservation-form');
+const duracionSelect = document.getElementById('duracion-select');
+const tipoSalaSelect = document.getElementById('tipo-sala-select');
+function calculatePrice() {
+const duracion = parseInt(duracionSelect.value);
+const tipoSala = tipoSalaSelect.value;
+const precioHora = tipoSala === 'pequena' ? 25 : 35;
+let precioBase = duracion * precioHora;
+let serviciosAdicionales = 0;
+let serviciosTexto = '';
+const checkboxes = document.querySelectorAll('input[name="servicios[]"]:checked');
+checkboxes.forEach(checkbox => {
+switch(checkbox.value) {
+case 'dj':
+serviciosAdicionales += 50;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>DJ Personalizado:</span><span>$50</span></div>';
+break;
+case 'decoracion':
+serviciosAdicionales += 30;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Decoración:</span><span>$30</span></div>';
+break;
+case 'barra_libre':
+serviciosAdicionales += 80;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Barra Libre:</span><span>$80</span></div>';
+break;
+case 'piqueos_premium':
+serviciosAdicionales += 40;
+serviciosTexto += '<div class="flex justify-between text-gray-300"><span>Piqueos Premium:</span><span>$40</span></div>';
+break;
+}
+});
+document.getElementById('precio-tipo').textContent = tipoSala === 'pequena' ? 'Pequeña' : 'Grande';
+document.getElementById('precio-base').textContent = precioBase;
+document.getElementById('servicios-precio').innerHTML = serviciosTexto;
+document.getElementById('precio-total').textContent = precioBase + serviciosAdicionales;
+}
+function openModal() {
+vipModal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+calculatePrice();
+}
+function closeModal() {
+vipModal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+vipForm.reset();
+calculatePrice();
+const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+checkboxes.forEach(checkbox => {
+checkbox.checked = false;
+const icon = checkbox.parentElement.querySelector('.checkbox-icon');
+icon.classList.add('hidden');
+});
+}
+reservarVipBtn.addEventListener('click', openModal);
+closeVipModal.addEventListener('click', closeModal);
+cancelVipReservation.addEventListener('click', closeModal);
+vipModal.addEventListener('click', function(e) {
+if (e.target === vipModal) {
+closeModal();
+}
+});
+duracionSelect.addEventListener('change', calculatePrice);
+tipoSalaSelect.addEventListener('change', calculatePrice);
+const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+checkboxes.forEach(checkbox => {
+checkbox.addEventListener('change', function() {
+const icon = this.parentElement.querySelector('.checkbox-icon');
+if (this.checked) {
+icon.classList.remove('hidden');
+} else {
+icon.classList.add('hidden');
+}
+calculatePrice();
+});
+});
+vipForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const nombre = this.querySelector('input[name="nombre"]').value;
+const telefono = this.querySelector('input[name="telefono"]').value;
+const fecha = this.querySelector('input[name="fecha"]').value;
+const hora = this.querySelector('input[name="hora"]').value;
+if (!nombre || !telefono || !fecha || !hora) {
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-red-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = 'Por favor completa todos los campos obligatorios';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 3000);
+return;
+}
+const notification = document.createElement('div');
+notification.className = 'fixed top-4 right-4 bg-green-600 text-white px-6 py-3 rounded-lg z-50';
+notification.textContent = '¡Reserva VIP enviada exitosamente! Te contactaremos pronto para confirmar.';
+document.body.appendChild(notification);
+setTimeout(() => notification.remove(), 4000);
+closeModal();
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'eteM6lms3j_Zp04lUwqzpw';
+    window.host = 'readdy.ai';
+</script>
+</body>
+</html>

@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<!-- saved from url=(0058)https://readdy.link/share/7ca5a7ca6ad8b4e509002301c1d6a6e6 -->
+<html lang="es"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" crossorigin="anonymous" async="" src="./Carta Completa_files/array.js.descargar"></script><script src="./Carta Completa_files/e.js.descargar"></script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carta Completa - SCAPE Restobar Karaoke</title>
+<script src="./Carta Completa_files/3.4.16"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+<link href="./Carta Completa_files/css2" rel="stylesheet">
+<link rel="stylesheet" href="estilos1.css" />
+<link rel="icon" href="imagen/scape1.ico">
+<link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+<script>
+tailwind.config = {
+theme: {
+extend: {
+colors: {
+primary: '#FF4500',
+secondary: '#FFD700'
+},
+borderRadius: {
+'none': '0px',
+'sm': '4px',
+DEFAULT: '8px',
+'md': '12px',
+'lg': '16px',
+'xl': '20px',
+'2xl': '24px',
+'3xl': '32px',
+'full': '9999px',
+'button': '8px'
+}
+}
+}
+}
+</script>
+</head>
+<body class="bg-black text-white">
+<nav class="fixed top-0 w-full z-50 backdrop-blur-sm border-b border-primary/20 bg-black/90">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<div class="flex items-center">
+<a href="SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke.html" data-readdy="true" class="text-2xl font-[&#39;Pacifico&#39;] fire-text">SCAPE</a>
+</div>
+<div class="hidden md:flex space-x-8">
+<a href="SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke.html" data-readdy="true" class="text-white hover:text-primary transition-colors">Inicio</a>
+<a href="SCAPE Restobar Karaoke - Cocteles, Pilsener, Club y Karaoke.html" class="text-primary font-semibold">Carta Completa</a>
+<a href="#karaoke" data-readdy="true" class="text-white hover:text-primary transition-colors">Karaoke</a>
+<a href="#eventos" data-readdy="true" class="text-white hover:text-primary transition-colors">Eventos</a>
+<a href="#reservas" data-readdy="true" class="text-white hover:text-primary transition-colors">Reservas</a>
+</div>
+<div class="flex items-center space-x-4">
+
+<div class="md:hidden">
+<button class="text-white hover:text-primary">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-menu-line ri-lg"></i>
+</div>
+</button>
+</div>
+</div>
+</div>
+</div>
+</nav>
+
+<section class="pt-20 pb-12 bg-gray-900">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-8">
+<h1 class="text-4xl md:text-6xl font-bold mb-4">
+<span class="fire-text">Carta Completa</span> de Bebidas
+</h1>
+<p class="text-xl text-gray-300 max-w-3xl mx-auto">
+Descubre nuestra amplia selección de cocteles artesanales, cervezas premium y bebidas especiales
+</p>
+</div>
+</div>
+</section>
+
+<section class="py-8 bg-black border-b border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col lg:flex-row gap-6">
+<div class="flex-1">
+<div class="relative">
+<input type="text" id="search-input" placeholder="Buscar bebidas..." class="w-full px-4 py-3 pl-12 bg-gray-800 border border-gray-700 rounded-lg text-white focus:border-primary focus:outline-none">
+<div class="absolute left-4 top-1/2 transform -translate-y-1/2 w-5 h-5 flex items-center justify-center">
+<i class="ri-search-line text-gray-400"></i>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap gap-3">
+<button class="filter-btn filter-active px-4 py-2 !rounded-button border border-primary transition-all whitespace-nowrap" data-filter="all">
+Todos
+</button>
+<button class="filter-btn px-4 py-2 !rounded-button border border-gray-600 text-gray-300 hover:border-primary hover:text-primary transition-all whitespace-nowrap" data-filter="cocteles">
+Cocteles
+</button>
+<button class="filter-btn px-4 py-2 !rounded-button border border-gray-600 text-gray-300 hover:border-primary hover:text-primary transition-all whitespace-nowrap" data-filter="cervezas">
+Cervezas
+</button>
+<button class="filter-btn px-4 py-2 !rounded-button border border-gray-600 text-gray-300 hover:border-primary hover:text-primary transition-all whitespace-nowrap" data-filter="sin-alcohol">
+Sin Alcohol
+</button>
+<button class="filter-btn px-4 py-2 !rounded-button border border-gray-600 text-gray-300 hover:border-primary hover:text-primary transition-all whitespace-nowrap" data-filter="licores">
+Licores
+</button>
+</div>
+</div>
+<div class="mt-6 flex flex-col sm:flex-row gap-4">
+<div class="flex items-center space-x-4">
+<span class="text-gray-400">Precio:</span>
+<div class="flex items-center space-x-2">
+<span class="text-sm text-gray-400">$5</span>
+<input type="range" id="price-range" min="5" max="50" value="50" class="w-32 h-2 bg-gray-700 rounded-lg appearance-none cursor-pointer">
+<span class="text-sm text-gray-400">$50</span>
+</div>
+<span id="price-display" class="text-secondary font-semibold">Hasta $50</span>
+</div>
+<div class="flex items-center space-x-4">
+<span class="text-gray-400">Ordenar:</span>
+<select id="sort-select" class="px-3 py-2 bg-gray-800 border border-gray-700 rounded text-white focus:border-primary focus:outline-none pr-8">
+<option value="name">Nombre A-Z</option>
+<option value="price-low">Precio: Menor a Mayor</option>
+<option value="price-high">Precio: Mayor a Menor</option>
+<option value="popular">Más Populares</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+
+<section class="py-12 bg-black min-h-screen">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div id="cocteles-clasicos" class="category-section mb-16">
+<h2 class="text-3xl font-bold text-white mb-8 flex items-center">
+<div class="w-8 h-8 flex items-center justify-center bg-primary rounded-lg mr-3">
+<i class="ri-cocktail-line text-white"></i>
+</div>
+Cocteles Clásicos
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="12" data-name="Mojito Clásico" style="display: block;">
+<img src="Imagen_bebidas/51787.jpg.jpg" alt="Mojito Clásico" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Mojito Clásico</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Popular</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Ron blanco, menta fresca, lima, azúcar, agua con gas</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$2.50</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="15" data-name="Whiskey Sour" style="display: block;">
+<img src="Imagen_bebidas/whiskey-sour.jpg" alt="Whiskey Sour" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Whiskey Sour</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Nuevo</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Whiskey bourbon, jugo de limón, jarabe simple, clara de huevo</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$3.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="14" data-name="Margarita Premium" style="display: block;">
+<img src="Imagen_bebidas/Margarita.jpg" alt="Margarita Premium" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Margarita Premium</h3>
+</div>
+<p class="text-gray-400 text-sm mb-3">Tequila premium, cointreau, jugo de lima fresco, sal de mar</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$4.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="16" data-name="Piña Colada" style="display: block;">
+<img src="Imagen_bebidas/piña colada.jpg" alt="Piña Colada" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Piña Colada</h3>
+</div>
+<p class="text-gray-400 text-sm mb-3">Ron blanco, crema de coco, jugo de piña, hielo frappe</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$6.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="especiales-casa" class="category-section mb-16">
+<h2 class="text-3xl font-bold text-white mb-8 flex items-center">
+<div class="w-8 h-8 flex items-center justify-center bg-secondary rounded-lg mr-3">
+<i class="ri-fire-line text-black"></i>
+</div>
+Especiales de la Casa
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="drink-card bg-gradient-to-br from-gray-900 to-gray-800 border border-secondary/30 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="18" data-name="Scape Fire" style="display: block;">
+<img src="Imagen_bebidas/scape_fire.jpg" alt="Scape Fire" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Scape Fire</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Especialidad</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Tequila premium, licor de naranja, chile habanero, lima</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$15.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gradient-to-br from-gray-900 to-gray-800 border border-secondary/30 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="20" data-name="Golden Sunset" style="display: block;">
+<img src="Imagen_bebidas/Golden.jpg" alt="Golden Sunset" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Golden Sunset</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Exclusivo</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Vodka premium, licor de durazno, jugo de naranja, granadina</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$20.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gradient-to-br from-gray-900 to-gray-800 border border-secondary/30 rounded-lg overflow-hidden card-hover" data-category="cocteles" data-price="22" data-name="Midnight Blues" style="display: block;">
+<img src="Imagen_bebidas/Midnight.jpg" alt="Midnight Blues" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Midnight Blues</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Premium</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Gin premium, curaçao azul, tónica, limón, enebro</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$22.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="cervezas-premium" class="category-section mb-16">
+<h2 class="text-3xl font-bold text-white mb-8 flex items-center">
+<div class="w-8 h-8 flex items-center justify-center bg-primary rounded-lg mr-3">
+<i class="ri-beer-line text-white"></i>
+</div>
+Cervezas Premium
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cervezas" data-price="3.5" data-name="Pilsener Botella" style="display: block;">
+<img src="Imagen_bebidas/pilsener.jpg" alt="Pilsener Botella" class="w-full h-15 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Pilsener Botella</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">330ml</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">La cerveza del Ecuador, refrescante y con cuerpo</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$2.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cervezas" data-price="4" data-name="Pilsener Lata" style="display: block;">
+<img src="Imagen_bebidas/PILSEN_lata.jpg" alt="Pilsener Lata" class="w-full h-15 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Pilsener Lata</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">355ml</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Presentación en lata, perfecta para compartir</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$3.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cervezas" data-price="4.5" data-name="Club Premium" style="display: block;">
+<img src="Imagen_bebidas/ClubPremiumRoja.jpg" alt="Club Premium" class="w-full h-15 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Club Premium</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">330ml</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Cerveza premium ecuatoriana de sabor único</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$2.50</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="cervezas" data-price="4.25" data-name="Club Verde" style="display: block;">
+<img src="Imagen_bebidas/Clubverde.jpg" alt="Club Verde" class="w-full h-15 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Club Verde</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">330ml</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Variedad verde con sabor más suave y refrescante</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$3.25</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="bebidas-sin-alcohol" class="category-section mb-16">
+<h2 class="text-3xl font-bold text-white mb-8 flex items-center">
+<div class="w-8 h-8 flex items-center justify-center bg-primary rounded-lg mr-3">
+<i class="ri-drop-line text-white"></i>
+</div>
+Bebidas sin Alcohol
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="sin-alcohol" data-price="6" data-name="Jugo Natural de Naranja" style="display: block;">
+<img src="Imagen_bebidas/jugodenaranja.jpg" alt="Jugo Natural de Naranja" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Jugo Natural de Naranja</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Natural</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">100% natural, recién exprimido, rico en vitamina C</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$2.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="sin-alcohol" data-price="7" data-name="Limonada de Coco" style="display: block;">
+<img src="Imagen_bebidas/limonconcoco.jpg" alt="Limonada de Coco" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Limonada de Coco</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Especial</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Limón fresco, agua de coco, hielo frappe, menta</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$1.75</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="sin-alcohol" data-price="8" data-name="Mocktail Tropical" style="display: block;">
+<img src="Imagen_bebidas/Mocktail.jpg" alt="Mocktail Tropical" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Mocktail Tropical</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Popular</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Piña, mango, maracuyá, granadina, agua con gas</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$2.25</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="sin-alcohol" data-price="5" data-name="Agua Saborizada" style="display: block;">
+<img src="Imagen_bebidas/Agua Saborizada.jpg" alt="Agua Saborizada" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Agua Saborizada</h3>
+</div>
+<p class="text-gray-400 text-sm mb-3">Agua purificada con sabores naturales de frutas</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$1.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id="licores-destilados" class="category-section mb-16">
+<h2 class="text-3xl font-bold text-white mb-8 flex items-center">
+<div class="w-8 h-8 flex items-center justify-center bg-secondary rounded-lg mr-3">
+<i class="ri-wine-glass-line text-black"></i>
+</div>
+Licores y Destilados
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="licores" data-price="25" data-name="Whiskey Premium" style="display: block;">
+<img src="Imagen_bebidas/Whiskey Premium.jpg" alt="Whiskey Premium" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Whiskey Premium</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Copa</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Selección de whiskeys premium internacionales</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$25.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="licores" data-price="20" data-name="Ron Añejo" style="display: block;">
+<img src="Imagen_bebidas/Ron Añejo.jpg" alt="Ron Añejo" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Ron Añejo</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Copa</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Ron añejo de alta calidad, perfecto para degustar</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$20.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="licores" data-price="30" data-name="Tequila Reposado" style="display: block;">
+<img src="Imagen_bebidas/Tequila Reposado.jpg" alt="Tequila Reposado" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Tequila Reposado</h3>
+<span class="bg-secondary text-black px-2 py-1 rounded text-xs">Copa</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Tequila 100% agave, reposado en barrica de roble</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$30.00</span>
+</div>
+</div>
+</div>
+
+<div class="drink-card bg-gray-900 rounded-lg overflow-hidden card-hover" data-category="licores" data-price="28" data-name="Vodka Premium" style="display: block;">
+<img src="Imagen_bebidas/Vodka Premium.jpg" alt="Vodka Premium" class="w-full h-40 object-cover object-top">
+<div class="p-4">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-lg font-bold text-white">Vodka Premium</h3>
+<span class="bg-primary text-white px-2 py-1 rounded text-xs">Copa</span>
+</div>
+<p class="text-gray-400 text-sm mb-3">Vodka ultra premium, destilado múltiples veces</p>
+<div class="flex justify-between items-center">
+<span class="text-xl font-bold text-secondary">$28.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<div id="cart-sidebar" class="fixed top-0 right-0 h-full w-96 bg-gray-900 border-l border-gray-700 z-50 cart-slide">
+<div class="p-6 h-full flex flex-col">
+<div class="flex justify-between items-center mb-6">
+<h3 class="text-xl font-bold text-white">Mi Pedido</h3>
+<button id="close-cart" class="text-gray-400 hover:text-white">
+<div class="w-6 h-6 flex items-center justify-center">
+<i class="ri-close-line ri-lg"></i>
+</div>
+</button>
+</div>
+<div id="cart-items" class="flex-1 overflow-y-auto space-y-4"></div>
+<div class="border-t border-gray-700 pt-4 mt-4">
+<div class="flex justify-between items-center mb-4">
+<span class="text-lg font-bold text-white">Total:</span>
+<span id="cart-total" class="text-2xl font-bold text-secondary">$0.00</span>
+</div>
+<button id="checkout-btn" class="w-full bg-primary hover:bg-primary/90 text-white py-3 !rounded-button font-semibold transition-all whitespace-nowrap disabled:opacity-50 disabled:cursor-not-allowed" disabled="">
+Proceder al Pedido
+</button>
+</div>
+</div>
+</div>
+
+<div id="cart-overlay" class="fixed inset-0 bg-black/50 z-40 hidden"></div>
+
+<footer class="bg-black py-16 border-t border-gray-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<div>
+<h3 class="text-2xl font-[&#39;Pacifico&#39;] fire-text mb-4">SCAPE</h3>
+<p class="text-gray-400 mb-4">
+El mejor restobar karaoke de la ciudad. Cocteles premium, cervezas Pilsener y Club, y la mejor experiencia de karaoke.
+</p>
+<div class="flex space-x-4">
+<a href="https://www.facebook.com/SCAPEbarkaraoke" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors">
+<i class="ri-facebook-fill text-white"></i>
+</a>
+<a href="https://www.instagram.com/scape_restobarkaraoke/" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors">
+<i class="ri-instagram-line text-white"></i>
+</a>
+<a href="https://www.tiktok.com/@scape_restobar?lang=es-419" class="w-10 h-10 flex items-center justify-center bg-primary rounded-full hover:bg-primary/90 transition-colors">
+<i class="ri-tiktok-line text-white"></i>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold mb-4">Horarios</h4>
+<div class="space-y-2 text-gray-400">
+<p>Lunes - Miércoles: 6:00 PM - 1:00 AM</p>
+<p>Jueves - Sábado: 6:00 PM - 3:00 AM</p>
+<p>Domingo: 6:00 PM - 12:00 AM</p>
+</div>
+</div>
+<div>
+<div>
+<h4 class="text-white font-bold mb-4">Ubicación</h4>
+<div class="space-y-3">
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+<span class="text-gray-400">Av. Calle esmeraldas/ frente agropecuaria Andrade</span>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-center">
+<div class="w-5 h-5 flex items-center justify-center mr-3">
+<i class="ri-map-pin-line text-primary"></i>
+</div>
+<span class="text-gray-400">Av.  Juan montalvo/ frente a la iglesia catolica central</span>
+</div>
+</div>
+</div>
+</div>
+
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 text-center">
+<p class="text-gray-400">
+© 2025 SCAPE Restobar Karaoke. Todos los derechos reservados.
+</p>
+</div>
+</div>
+</footer>
+
+<script type="text/javascript" crossorigin="anonymous" src="./Carta Completa_files/surveys.js.descargar"></script><script type="text/javascript" crossorigin="anonymous" src="./Carta Completa_files/config.js.descargar"></script><script type="text/javascript" crossorigin="anonymous" src="./Carta Completa_files/dead-clicks-autocapture.js.descargar"></script><script id="cart-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+let cart = [];
+const cartToggle = document.getElementById('cart-toggle');
+const cartSidebar = document.getElementById('cart-sidebar');
+const cartOverlay = document.getElementById('cart-overlay');
+const closeCart = document.getElementById('close-cart');
+const cartCount = document.getElementById('cart-count');
+const cartItems = document.getElementById('cart-items');
+const cartTotal = document.getElementById('cart-total');
+const checkoutBtn = document.getElementById('checkout-btn');
+
+function openCart() {
+cartSidebar.classList.add('open');
+cartOverlay.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+}
+
+function closeCartSidebar() {
+cartSidebar.classList.remove('open');
+cartOverlay.classList.add('hidden');
+document.body.style.overflow = 'auto';
+}
+
+function updateCartUI() {
+cartCount.textContent = cart.reduce((sum, item) => sum + item.quantity, 0);
+const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+cartTotal.textContent = `$${total.toFixed(2)}`;
+
+cartItems.innerHTML = '';
+cart.forEach((item, index) => {
+const cartItem = document.createElement('div');
+cartItem.className = 'bg-gray-800 rounded-lg p-4';
+cartItem.innerHTML = `
+<div class="flex items-center space-x-3">
+<img src="${item.image}" alt="${item.name}" class="w-12 h-12 object-cover rounded">
+<div class="flex-1">
+<h4 class="text-white font-semibold text-sm">${item.name}</h4>
+<p class="text-secondary font-bold">$${item.price}</p>
+</div>
+</div>
+<div class="flex items-center justify-between mt-3">
+<div class="flex items-center space-x-2">
+<button class="quantity-btn w-8 h-8 flex items-center justify-center bg-gray-700 rounded hover:bg-gray-600" data-action="decrease" data-index="${index}">
+<i class="ri-subtract-line text-white"></i>
+</button>
+<input type="number" class="quantity-input w-12 text-center bg-gray-700 border border-gray-600 rounded text-white text-sm" value="${item.quantity}" min="1" data-index="${index}">
+<button class="quantity-btn w-8 h-8 flex items-center justify-center bg-gray-700 rounded hover:bg-gray-600" data-action="increase" data-index="${index}">
+<i class="ri-add-line text-white"></i>
+</button>
+</div>
+<button class="remove-item text-red-400 hover:text-red-300" data-index="${index}">
+<div class="w-5 h-5 flex items-center justify-center">
+<i class="ri-delete-bin-line"></i>
+</div>
+</button>
+</div>
+`;
+cartItems.appendChild(cartItem);
+});
+
+checkoutBtn.disabled = cart.length === 0;
+}
+
+cartToggle.addEventListener('click', openCart);
+closeCart.addEventListener('click', closeCartSidebar);
+cartOverlay.addEventListener('click', closeCartSidebar);
+
+document.addEventListener('click', function(e) {
+if (e.target.classList.contains('add-to-cart')) {
+const name = e.target.dataset.name;
+const price = parseFloat(e.target.dataset.price);
+const image = e.target.dataset.image;
+
+const existingItem = cart.find(item => item.name === name);
+if (existingItem) {
+existingItem.quantity += 1;
+} else {
+cart.push({ name, price, image, quantity: 1 });
+}
+updateCartUI();
+}
+
+if (e.target.classList.contains('quantity-btn') || e.target.closest('.quantity-btn')) {
+const btn = e.target.closest('.quantity-btn');
+const action = btn.dataset.action;
+const index = parseInt(btn.dataset.index);
+
+if (action === 'increase') {
+cart[index].quantity += 1;
+} else if (action === 'decrease' && cart[index].quantity > 1) {
+cart[index].quantity -= 1;
+}
+updateCartUI();
+}
+
+if (e.target.classList.contains('remove-item') || e.target.closest('.remove-item')) {
+const btn = e.target.closest('.remove-item');
+const index = parseInt(btn.dataset.index);
+cart.splice(index, 1);
+updateCartUI();
+}
+});
+
+cartItems.addEventListener('change', function(e) {
+if (e.target.classList.contains('quantity-input')) {
+const index = parseInt(e.target.dataset.index);
+const newQuantity = parseInt(e.target.value);
+if (newQuantity > 0) {
+cart[index].quantity = newQuantity;
+updateCartUI();
+}
+}
+});
+
+checkoutBtn.addEventListener('click', function() {
+if (cart.length > 0) {
+alert('¡Pedido enviado! Te contactaremos pronto para confirmar tu orden.');
+cart = [];
+updateCartUI();
+closeCartSidebar();
+}
+});
+
+updateCartUI();
+});
+</script>
+
+<script id="filter-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const filterBtns = document.querySelectorAll('.filter-btn');
+const drinkCards = document.querySelectorAll('.drink-card');
+const searchInput = document.getElementById('search-input');
+const priceRange = document.getElementById('price-range');
+const priceDisplay = document.getElementById('price-display');
+const sortSelect = document.getElementById('sort-select');
+
+function filterDrinks() {
+const activeFilter = document.querySelector('.filter-btn.filter-active').dataset.filter;
+const searchTerm = searchInput.value.toLowerCase();
+const maxPrice = parseFloat(priceRange.value);
+
+drinkCards.forEach(card => {
+const category = card.dataset.category;
+const name = card.dataset.name.toLowerCase();
+const price = parseFloat(card.dataset.price);
+
+const matchesFilter = activeFilter === 'all' || category === activeFilter;
+const matchesSearch = name.includes(searchTerm);
+const matchesPrice = price <= maxPrice;
+
+if (matchesFilter && matchesSearch && matchesPrice) {
+card.style.display = 'block';
+} else {
+card.style.display = 'none';
+}
+});
+}
+
+function sortDrinks() {
+const sortValue = sortSelect.value;
+const categories = document.querySelectorAll('.category-section');
+
+categories.forEach(category => {
+const grid = category.querySelector('.grid');
+const cards = Array.from(grid.querySelectorAll('.drink-card'));
+
+cards.sort((a, b) => {
+switch (sortValue) {
+case 'name':
+return a.dataset.name.localeCompare(b.dataset.name);
+case 'price-low':
+return parseFloat(a.dataset.price) - parseFloat(b.dataset.price);
+case 'price-high':
+return parseFloat(b.dataset.price) - parseFloat(a.dataset.price);
+case 'popular':
+return a.querySelector('.bg-primary') ? -1 : 1;
+default:
+return 0;
+}
+});
+
+cards.forEach(card => grid.appendChild(card));
+});
+}
+
+filterBtns.forEach(btn => {
+btn.addEventListener('click', function() {
+filterBtns.forEach(b => {
+b.classList.remove('filter-active');
+b.classList.add('border-gray-600', 'text-gray-300');
+b.classList.remove('bg-primary', 'text-white', 'border-primary');
+});
+
+this.classList.add('filter-active');
+this.classList.remove('border-gray-600', 'text-gray-300');
+this.classList.add('bg-primary', 'text-white', 'border-primary');
+
+filterDrinks();
+});
+});
+
+searchInput.addEventListener('input', filterDrinks);
+
+priceRange.addEventListener('input', function() {
+priceDisplay.textContent = `Hasta $${this.value}`;
+filterDrinks();
+});
+
+sortSelect.addEventListener('change', sortDrinks);
+
+filterDrinks();
+});
+</script>
+
+<script id="navigation-scroll">
+document.addEventListener('DOMContentLoaded', function() {
+const nav = document.querySelector('nav');
+
+window.addEventListener('scroll', function() {
+if (window.scrollY > 100) {
+nav.classList.add('bg-black');
+nav.classList.remove('bg-black/90');
+} else {
+nav.classList.add('bg-black/90');
+nav.classList.remove('bg-black');
+}
+});
+});
+</script>
+
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'eteM6lms3j_Zp04lUwqzpw';
+    window.host = 'readdy.ai';
+</script>
+<script src="./Carta Completa_files/share.js.descargar"></script>
+</body>
+</html>
